@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "jsonresume-theme-even": "^0.26.1",
+    "jsonresume-theme-flat": "^0.3.7",
+    "resumed": "^6.1.0"
+  },
+  "scripts": {
+    "build": "resumed render resume.json -t jsonresume-theme-flat -o index.html"
+  }
+}

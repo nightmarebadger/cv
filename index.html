@@ -1,0 +1,645 @@
+<!doctype html>
+<html>
+
+<head>
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, minimal-ui">
+
+	<title>Natan Žabkar</title>
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.2.0/css/bootstrap.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/octicons/2.0.2/octicons.min.css">
+
+	<style type="text/css">
+		@import url(https://fonts.googleapis.com/css?family=Lato:400,700
+);
+
+		body {
+			background: #fff;
+			font-family: Lato, sans-serif;
+			margin: 0 0 80px;
+		}
+
+		a {
+			color: #2ecc71;
+		}
+
+		a:focus,
+		a:hover {
+			color: #f1c40f;
+			text-decoration: none;
+		}
+
+		p {
+			line-height: 1.5;
+			margin: 0;
+		}
+
+		p+p {
+			margin-top: 10px;
+		}
+
+		h1,
+		h2,
+		h3,
+		h4 {
+			margin-top: 0
+		}
+
+		section {
+			margin-top: 30px;
+		}
+
+		li {
+			line-height: 1.8;
+			list-style: none;
+		}
+
+		li:before {
+			content: "\f052";
+			float: left;
+			font: 13px Octicons;
+			margin-top: 6px;
+			margin-left: -20px;
+			opacity: .1;
+			position: absolute;
+		}
+
+		blockquote {
+			border-left: 5px solid #e7e9ec;
+			font-size: 14px;
+		}
+
+		em {
+			color: #95a5a6;
+			font-weight: normal;
+			font-style: normal;
+		}
+
+		h4 span:first-child {
+			color: #000;
+			font-weight: bold;
+		}
+
+		.container {
+			max-width: 750px;
+			padding: 0 30px;
+		}
+
+		.col-sm-6 {
+			margin-bottom: 10px;
+		}
+
+		.col-sm-12 h4 {
+			margin-top: 12px;
+		}
+
+		.col-sm-12+.col-sm-12 {
+			margin-top: 30px;
+		}
+
+		#header {
+			background: #f4f6f6;
+			padding: 50px 0;
+			margin-bottom: 30px;
+		}
+
+		#header h2 {
+			color: #95a5a6;
+			font-size: 24px;
+		}
+
+		#content h3 {
+			color: #f1c40f;
+			font-size: 26px;
+			margin-top: -4px;
+		}
+
+		#content aside {
+			text-align: right;
+			padding-right: 30px;
+		}
+
+		#profiles .network {
+			text-transform: capitalize;
+		}
+
+		#work .position,
+		#volunteer .position {
+			font-weight: bold;
+			margin-bottom: 8px;
+		}
+
+		#education .area {
+			font-weight: bold;
+		}
+
+		#education .area:before {
+			content: "\f0d7";
+			font: 16px Octicons;
+			margin-right: 6px;
+		}
+
+		#education .studyType {
+			margin-left: 25px;
+		}
+
+		#awards .summary,
+		#publications .summary {
+			margin-top: 8px;
+		}
+
+		#publications .website a:before {
+			content: attr(href);
+		}
+
+		@media (min-width: 480px) {
+			.strike-through {
+				border-top: 1px solid #f4f6f6;
+				height: 20px;
+				margin-top: 12px;
+				margin-bottom: -2px;
+				position: relative;
+			}
+
+			.strike-through span,
+			.strike-through a {
+				background: #fff;
+				position: absolute;
+			}
+
+			.strike-through span:first-child {
+				padding-right: 20px;
+				margin-top: -12px;
+			}
+
+			.strike-through span+span {
+				font-size: 14px;
+				margin-top: -10px;
+				padding-left: 20px;
+				right: 0;
+			}
+		}
+
+		@media (max-width: 768px) {
+			.col-sm-6:last-child {
+				margin-bottom: 0px;
+			}
+
+			#content aside {
+				margin-bottom: 20px;
+				padding-right: 0;
+				text-align: left;
+			}
+
+			#publications .website a:before {
+				content: "View publication";
+			}
+		}
+
+		@media (max-width: 480px) {
+			h1 {
+				font-size: 26px;
+			}
+
+			.date {
+				font-size: 14px;
+				margin-bottom: 5px;
+			}
+
+			.strike-through span:first-child {
+				margin-bottom: 7px;
+			}
+
+			.strike-through span {
+				display: block;
+			}
+
+			#header {
+				margin-bottom: 10px;
+				padding: 40px 0;
+			}
+
+			#actions {
+				display: none;
+			}
+		}
+	</style>
+
+</head>
+
+<body>
+
+	<header id="header">
+		<div class="container">
+			<div class="row">
+				<div class="col-sm-9 col-sm-push-3">
+					<h1>
+						Natan Žabkar
+					</h1>
+					<h2>
+						Engineering Manager
+					</h2>
+				</div>
+			</div>
+		</div>
+	</header>
+	<div id="content" class="container">
+
+		<section id="contact" class="row">
+			<aside class="col-sm-3">
+				<h3>Contact</h3>
+			</aside>
+			<div class="col-sm-9">
+				<div class="row">
+					<div class="col-sm-6">
+						<strong>Email</strong>
+						<div class="email">natan.zabkar@gmail.com</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="about" class="row">
+			<aside class="col-sm-3">
+				<h3>About</h3>
+			</aside>
+			<div class="col-sm-9">
+				<p>Engineering Manager and technical leader with over 13 years of industry experience delivering complex
+					systems across data, back-end and product domains. I enjoy tackling problems end-to-end from
+					ideation and design to delivery, feedback and continuous improvement.</p>
+				<p>Known for building effective,
+					psychologically safe teams that deliver consistently under uncertain circumstances. Experienced in
+					scaling organisations through hiring, mentoring and strong cross-functional alignment. Equally
+					comfortable in technical deep-dives or strategic discussions on direction, impact, growth, and
+					execution.</p>
+			</div>
+		</section>
+		<section id="profiles" class="row">
+			<aside class="col-sm-3">
+				<h3>Profiles</h3>
+			</aside>
+			<div class="col-sm-9">
+				<div class="row">
+					<div class="col-sm-6">
+						<strong class="network">
+							LinkedIn
+						</strong>
+						<div class="username">
+							<div class="url">
+								<a href="https://www.linkedin.com/in/natanzabkar/">Natan Žabkar</a>
+							</div>
+						</div>
+					</div>
+					<div class="col-sm-6">
+						<strong class="network">
+							GitHub
+						</strong>
+						<div class="username">
+							<div class="url">
+								<a href="https://github.com/nightmarebadger">nightmarebadger</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="work" class="row">
+			<aside class="col-sm-3">
+				<h3>Work</h3>
+			</aside>
+			<div class="col-sm-9">
+				<div class="row">
+					<div class="col-sm-12">
+						<h4 class="strike-through">
+							<span>topi</span>
+							<span class="date">
+								January 2023 —
+							</span>
+						</h4>
+						<div class="website pull-right">
+							<a href="https://topi.eu/">https://topi.eu/</a>
+						</div>
+						<div class="position">
+							Engineering Manager
+						</div>
+						<div class="summary">
+							<p>Joining the Series A startup as their third Engineering Manager, I&#x27;ve supported the
+								company through various adaptations and strategic pivots, culminating in a successful
+								acquisition. I&#x27;ve line managed 4-10 people, led multiple cross-functional teams,
+								and owned technical and product direction for data systems. I&#x27;ve been instrumental
+								in the hiring process at all levels (definition and execution) and partnered closely
+								with leadership on fundraising and due diligence.</p>
+						</div>
+						<h4>Highlights</h4>
+						<ul class="highlights">
+							<li class="bullet">Took ownership of the 6+ months effort to create detailed revenue, risk
+								and portfolio health reports for Macquarie bank to ensure continued funding.</li>
+							<li class="bullet">Took ownership of a similar effort for PEAC Solutions bank, working
+								against a very tight deadline post-acquisition. On top of delivering the results on
+								time, I managed to simplify and improve our internal data flow, significantly improving
+								reliability, confidence and automated testing.</li>
+							<li class="bullet">Designed core parts of the hiring process, conducted most of the
+								interviews and trained other interviewers. Roles ranged from &quot;working student&quot;
+								roles to CTO and Head of Engineering positions.</li>
+							<li class="bullet">Guided teams to deliver various product features ranging across
+								front-end, back-end, and data, using MVP and incremental delivery principles.</li>
+						</ul>
+					</div>
+					<div class="col-sm-12">
+						<h4 class="strike-through">
+							<span>Wayflyer</span>
+							<span class="date">
+								October 2021 — December 2022
+							</span>
+						</h4>
+						<div class="website pull-right">
+							<a href="https://wayflyer.com/">https://wayflyer.com/</a>
+						</div>
+						<div class="position">
+							Senior Product Engineer -&gt; Lead Engineer -&gt; Engineering Manager
+						</div>
+						<div class="summary">
+							<p>I joined the company during a pivotal period when the engineering department was just
+								dividing into two teams and still organising sprints directly with the COO. I&#x27;ve
+								gotten heavily involved in people growth through hiring and onboarding and helped the
+								company scale from 14 to 90+ engineers. I&#x27;ve had the pleasure of building two teams
+								around me as the Lead Engineer and Engineering Manager, working to make us an effective
+								and psychologically safe group while running cross-team projects.</p>
+						</div>
+						<h4>Highlights</h4>
+						<ul class="highlights">
+							<li class="bullet">Barely a month into the job, I led a multi-week response to a Google
+								verification incident that required significant changes to our onboarding flows,
+								authentication, secrets management, privacy policy and Google console setup, without
+								adversely affecting our customers.</li>
+							<li class="bullet">Planned, technically designed and successfully delivered
+								&#x27;multi-store&#x27;, the first big cross-team project after a restructure into
+								smaller pods. This involved changes to the majority of our data systems plus a live
+								migration of all ~3000 customers, all achieved without disrupting operation.</li>
+							<li class="bullet">Started with hands-on coding to help delivery, moved to a hands-off
+								enablement role as the team grew.</li>
+							<li class="bullet">Conducted 5-10 interviews weekly for a few months, trained other
+								interviewers.</li>
+						</ul>
+					</div>
+					<div class="col-sm-12">
+						<h4 class="strike-through">
+							<span>Skyscanner Ltd</span>
+							<span class="date">
+								January 2016 — October 2021
+							</span>
+						</h4>
+						<div class="website pull-right">
+							<a href="https://www.skyscanner.net/">https://www.skyscanner.net/</a>
+						</div>
+						<div class="position">
+							Software Engineer -&gt; Engineering Manager
+						</div>
+						<div class="summary">
+							<p>Started as a software engineer in a marketing-focused engineering team, progressing to
+								technical lead in two years and then moving into management. I ended up leading two
+								squads and line managing up to 13 people, picking up both the technical and product lead
+								role in one squad. My technical focus shifted to higher level planning and alignment,
+								with a focus on architecture and systems design, though I continued to regularly work on
+								low-level implementation.</p>
+						</div>
+						<h4>Highlights</h4>
+						<ul class="highlights">
+							<li class="bullet">Responsible for delivery, quality and dependability of the squad. This
+								included multiple years of quarterly planning, impact and delivery estimations, and
+								stakeholder management.</li>
+							<li class="bullet">Accountable for the marketing tracking, valuation, and attribution
+								pipeline for the full company.</li>
+							<li class="bullet">Introduced pip-tools company-wide as a solution for handling transitive
+								dependencies in Python.</li>
+							<li class="bullet">Designed technical solution for moving from 700+ partners to one
+								consolidated platform, which required changes to the partner setup, external APIs,
+								tracking and reporting.</li>
+							<li class="bullet">Planned and implemented marketing related GDPR solutions, focused around
+								data collection affiliates marketing and 3rd party sharing of information.</li>
+							<li class="bullet">Owned the &#x27;pandemic response&#x27; in the tribe, which included
+								aligning ~120 people across ~10 teams and being accountable for tribe-level metrics,
+								reporting and 3rd party negotiations.</li>
+						</ul>
+					</div>
+					<div class="col-sm-12">
+						<h4 class="strike-through">
+							<span>Older work experience</span>
+							<span class="date">
+								2009 — 2016
+							</span>
+						</h4>
+						<div class="summary">
+							<p>Consolidation of older work experience. Working as a full-stack software engineer on CMS
+								systems and intranets for an international audience. Teaching Python, C, general
+								computer knowledge. Creating, evaluating and grading university exams and assignments.
+								Creating Linux custom environment for university use. Running a successful
+								extracurricular programming club that grew from ~3 to ~35 members.</p>
+						</div>
+						<h4>Highlights</h4>
+						<ul class="highlights">
+							<li class="bullet">Full-stack software engineer at Termitnjak d.o.o. (2013 - 2016)</li>
+							<li class="bullet">Lead of the programming club at Gimnazija Vič (2012 - 2016).</li>
+							<li class="bullet">Demonstrator / teaching assistant at University of Ljubljana, FMF (2010 -
+								2013).</li>
+							<li class="bullet">Technical work in computer center at University of Ljubljana, FMF (2011 -
+								2012).</li>
+							<li class="bullet">Co-lead of the programming club at Gimnazija Vič (2009 - 2012).</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="volunteer" class="row">
+			<aside class="col-sm-3">
+				<h3>Volunteer</h3>
+			</aside>
+			<div class="col-sm-9">
+				<div class="row">
+					<div class="col-sm-12">
+						<h4 class="strike-through">
+							<span>Code First Girls</span>
+							<span class="date">
+								2019 — 2021
+							</span>
+						</h4>
+						<div class="website pull-right">
+							<a href="https://codefirstgirls.org.uk/">https://codefirstgirls.org.uk/</a>
+						</div>
+						<div class="position">
+							Instructor
+						</div>
+						<div class="summary">
+							<p>Volunteer instructor for multiple 10 week Code First Girl basic web development courses,
+								with over 80 participants.</p>
+						</div>
+					</div>
+					<div class="col-sm-12">
+						<h4 class="strike-through">
+							<span>Open Source</span>
+							<span class="date">
+								—
+							</span>
+						</h4>
+						<div class="summary">
+							<p>Open source is an important part of any engineering toolset, and occasionally I had the
+								opportunity to contribute back.</p>
+						</div>
+						<h4>Highlights</h4>
+						<ul class="highlights">
+							<li class="bullet">Attended various talks and conferences as an attendee and speaker.</li>
+							<li class="bullet">Helped organise and attended two &#x27;Zidanca sprints&#x27;, one focused
+								on developing Kotti and NixOS, the second being a strategic Plone 5 delivery sprint.
+							</li>
+							<li class="bullet">Worked on various OS projects, mainly Plone, Pyramid, Kotti and Luigi.
+							</li>
+							<li class="bullet">Part of core Plone contributors team.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="education" class="row">
+			<aside class="col-sm-3">
+				<h3>Education</h3>
+			</aside>
+			<div class="col-sm-9">
+				<div class="row">
+					<div class="col-sm-12">
+						<h4 class="strike-through">
+							<span>University of Ljubljana, FMF</span>
+							<span class="date">
+								2009 — 2012
+							</span>
+						</h4>
+						<div class="area">
+							Theoretical Mathematics
+						</div>
+						<div class="studyType">
+							Bachelor
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="awards" class="row">
+			<aside class="col-sm-3">
+				<h3>Awards</h3>
+			</aside>
+			<div class="col-sm-9">
+				<div class="row">
+					<div class="col-sm-12">
+						<h4 class="strike-through">
+							<span>&quot;Top 5&quot; talk at QCon London 2025</span>
+						</h4>
+						<div class="date pull-right">
+							<em>Awarded</em>
+							April 2025
+						</div>
+						<div class="awarder">
+							<em>by</em>
+							<strong>QCon London 2025</strong>
+						</div>
+						<div class="summary">
+							I&#x27;ve had the absolute pleasure of speaking at QCon London 2025, where my talk titled
+							&quot;<a href="https://www.infoq.com/presentations/team-diversity-productivity/">Creating
+								Impactful Teams Across Diverse Work Environments</a>&quot; was voted &quot;Top
+							5&quot; by attendees amongst ~100 sessions.
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+		<section id="skills" class="row">
+			<aside class="col-sm-3">
+				<h3>Skills</h3>
+			</aside>
+			<div class="col-sm-9">
+				<div class="row">
+					<div class="col-sm-12">
+						<div class="name">
+							<h4>Technical expertise</h4>
+						</div>
+						<ul class="keywords">
+							<li>Languages: Expert in Python (data, back-end, visualisations), working knowledge of
+								modern web development stack (React, Node.js, TypeScript)</li>
+							<li>Database systems: SQL and NoSQL (BigQuery, PostgreSQL, AWS Athena, AWS Glue, AWS
+								DynamoDB, Databricks, ElasticSearch), scaling up to terabytes of data</li>
+							<li>Data pipelines: Large-scale pipelines (Airflow, Luigi, DBT, AWS Batch, Spark), scaling
+								up to hundreds of thousands tasks per day.</li>
+							<li>Architecture &amp; Operations: Scaleable systems design, cloud platforms (AWS, GCP),
+								CI/CD (Git, Docker, Drone), infrastructure-as-code (CloudFormation, Terraform)</li>
+							<li>Testing &amp; Reliability: Strong focus on experimentation, metrics, automation and
+								dependable delivery processes.</li>
+						</ul>
+					</div>
+					<div class="col-sm-12">
+						<div class="name">
+							<h4>Leadership and management</h4>
+						</div>
+						<ul class="keywords">
+							<li>Experienced line manager, mentor and teacher for engineers at all levels.</li>
+							<li>Skilled in hiring, onboarding, and growing teams and individuals through multiple
+								promotions, role or squad transitions, and performance improvement plans (PIPs).</li>
+							<li>Expertise with planning, impact estimation, prioritisation, alignment and stakeholder
+								communication.</li>
+							<li>An advocate for psychological safety, cross-team collaboration, and clear communication.
+							</li>
+						</ul>
+					</div>
+					<div class="col-sm-12">
+						<div class="name">
+							<h4>Emerging &amp; cross-domain knowledge</h4>
+						</div>
+						<ul class="keywords">
+							<li>Theoretical and practical knowledge in applying AI/LLMs in professional and personal
+								settings.</li>
+							<li>Comfortable bridging technical and non-technical discussions, especially around
+								data-driven and data-informed decision-making and product strategy.</li>
+							<li>Experience and enthusiasm for turning chaos into order.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="languages" class="row">
+			<aside class="col-sm-3">
+				<h3>Languages</h3>
+			</aside>
+			<div class="col-sm-9">
+				<div class="row">
+					<div class="col-sm-6">
+						<div class="language">
+							<strong>English</strong>
+						</div>
+						<div class="fluency">
+							Full proficiency
+						</div>
+					</div>
+					<div class="col-sm-6">
+						<div class="language">
+							<strong>Slovenian</strong>
+						</div>
+						<div class="fluency">
+							Native speaker
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+
+	</div>
+
+</body>
+
+</html>

@@ -4,7 +4,7 @@
     "label": "Engineering Manager",
     "picture": "",
     "email": "natan.zabkar@gmail.com",
-    "summary": "Engineering Manager and technical squad lead that likes to tackle problems end-to-end, from ideation, development and release to the feedback & improvement cycle. Enabling teams to deliver value consistently and reliably on difficult problems. 10 years of industry experience, with main focus on leadership, back-end, data, with experience in front-end and DevOps as well. ",
+    "summary": "Engineering Manager and technical leader with over 13 years of industry experience delivering complex systems across data, back-end and product domains. I enjoy tackling problems end-to-end from ideation and design to delivery, feedback and continuous improvement. Known for building effective, psychologically safe teams that deliver consistently under uncertain circumstances. Experienced in scaling organisations through hiring, mentoring and strong cross-functional alignment. Equally comfortable in technical deep-dives or strategic discussions on direction, impact, growth, and execution.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -14,14 +14,14 @@
     },
     "profiles": [
       {
-        "network": "GitHub",
-        "username": "nightmarebadger",
-        "url": "https://github.com/nightmarebadger"
-      },
-      {
         "network": "LinkedIn",
         "username": "Natan Žabkar",
         "url": "https://www.linkedin.com/in/natanzabkar/"
+      },
+      {
+        "network": "GitHub",
+        "username": "nightmarebadger",
+        "url": "https://github.com/nightmarebadger"
       }
     ]
   },
@@ -31,63 +31,49 @@
       "position": "Engineering Manager",
       "website": "https://topi.eu/",
       "startDate": "January 2023",
-      "summary": "",
+      "summary": "Joining the Series A startup as their third Engineering Manager, I've supported the company through various adaptations and strategic pivots, culminating in a successful acquisition. I've line managed 4-10 people, led multiple cross-functional teams, and owned technical and product direction for data systems. I've been instrumental in the hiring process at all levels (definition and execution) and partnered closely with leadership on fundraising and due diligence.",
       "highlights": [
-        ""
+        "Took ownership of the 6+ months effort to create detailed revenue, risk and portfolio health reports for Macquarie bank to ensure continued funding.",
+        "Took ownership of a similar effort for PEAC Solutions bank, working against a very tight deadline post-acquisition. On top of delivering the results on time, I managed to simplify and improve our internal data flow, significantly improving reliability, confidence and automated testing.",
+        "Designed core parts of the hiring process, conducted most of the interviews and trained other interviewers. Roles ranged from \"working student\" roles to CTO and Head of Engineering positions.",
+        "Guided teams to deliver various product features ranging across front-end, back-end, and data, using MVP and incremental delivery principles."
       ]
     },
     {
       "company": "Wayflyer",
-      "position": "Senior Product Engineer, Lead Engineer, Engineering Manager",
+      "position": "Senior Product Engineer -> Lead Engineer -> Engineering Manager",
       "website": "https://wayflyer.com/",
-      "startDate": "Oct 2021",
+      "startDate": "October 2021",
       "endDate": "December 2022",
       "summary": "I joined the company during a pivotal period when the engineering department was just dividing into two teams and still organising sprints directly with the COO. I've gotten heavily involved in people growth through hiring and onboarding and helped the company scale from 14 to 90+ engineers. I've had the pleasure of building two teams around me as the Lead Engineer and Engineering Manager, working to make us an effective and psychologically safe group while running cross-team projects.",
       "highlights": [
-        "A month into the job, I led a multi-week response to a Google verification incident that required significant changes to our onboarding flows, authentication, secrets management, privacy policy and Google console setup, without adversely affecting our customers.",
-        "Planned, technically designed and successfully delivered 'multi-store', the first big cross-team project after a restructure into smaller pods. This involved changes to the majority of our data systems plus a live migration of all of our customers, all achieved without disrupting operation.",
+        "Barely a month into the job, I led a multi-week response to a Google verification incident that required significant changes to our onboarding flows, authentication, secrets management, privacy policy and Google console setup, without adversely affecting our customers.",
+        "Planned, technically designed and successfully delivered 'multi-store', the first big cross-team project after a restructure into smaller pods. This involved changes to the majority of our data systems plus a live migration of all ~3000 customers, all achieved without disrupting operation.",
         "Started with hands-on coding to help delivery, moved to a hands-off enablement role as the team grew.",
-        "Conducted 5-10 interviews per week for a few months, trained other interviewers."
+        "Conducted 5-10 interviews weekly for a few months, trained other interviewers."
       ]
     },
     {
       "company": "Skyscanner Ltd",
-      "position": "Engineering Manager",
+      "position": "Software Engineer -> Engineering Manager",
       "website": "https://www.skyscanner.net/",
-      "startDate": "Jan 2019",
-      "endDate": "Oct 2021",
-      "summary": "On top of technical squad lead responsibilities I started line managing an average of 6 people, up to 13 people while leading two squads. Though I shifted into a more organisational, planning and mentoring/support role, I kept my skills sharp by continuing to design solutions, pair code, work on development tickets and stay on the on-call rotation. The teams went through various iterations, from small teams of 5 engineers to 10+ cross-discipline (engineering, product, data science, marketing) teams.",
+      "startDate": "January 2016",
+      "endDate": "October 2021",
+      "summary": "Started as a software engineer in a marketing-focused engineering team, progressing to technical lead in two years and then moving into management. I ended up leading two squads and line managing up to 13 people, picking up both the technical and product lead role in one squad. My technical focus shifted to higher level planning and alignment, with a focus on architecture and systems design, though I continued to regularly work on low-level implementation.",
       "highlights": [
+        "Responsible for delivery, quality and dependability of the squad. This included multiple years of quarterly planning, impact and delivery estimations, and stakeholder management.",
+        "Accountable for the marketing tracking, valuation, and attribution pipeline for the full company.",
         "Introduced pip-tools company-wide as a solution for handling transitive dependencies in Python.",
         "Designed technical solution for moving from 700+ partners to one consolidated platform, which required changes to the partner setup, external APIs, tracking and reporting.",
-        "Helped implement the GDPR solutions, focused around data collection and the information we share with partners.",
-        "Aligned dozens of people across the business to decentralise the marketing data pipelines.",
-        "Proposed vision for squad with a plan of incremental delivery over multiple years of quarterly planning through impact and delivery estimation and stakeholder management.",
-        "Responsible for delivery, quality and dependability of the squad.",
-        "Active in hiring, doing interviews from graduate to senior levels.",
-        "Experience with tracking, valuation and attribution of internal events in a complex ecosystem."
-      ]
-    },
-    {
-      "company": "Skyscanner Ltd",
-      "position": "Software Engineer",
-      "website": "https://www.skyscanner.net/",
-      "startDate": "Jan 2016",
-      "endDate": "Jan 2019",
-      "summary": "Starting as a software engineer in a small engineering team that supported marketing. The focus was primarily on automation and data; gathering (various batch or API partner integrations), cleanup, consolidation and storage (data ETL), sending data back to partners (reporting and automated marketing inventory building) which was primarily done in Python and SQL-like languages (Google BigQuery, Amazon Redshift). A growing list of responsibilities around planning, estimation and stakeholder management culminated in taking over the technical squad lead role after 2 years in this position.",
-      "highlights": [
-        "Defined squad Python standards, introduced strict automatic linting of our codebases.",
-        "Created and taught an internal 12 week Python course and an internal SQL course.",
-        "Mentored multiple people, two of which successfully moved from a non-engineering role to a Software Engineer position.",
-        "Found and fixed a difficult bug which resulted in our historic marketing revenue estimations becoming up to 20% incorrect.",
-        "Redesigned and rebuilt internal marketing data pipelines to increase performance, add detailed automated testing and reduce error rates. This later grew to over 100 internal data pipelines before moving to a decentralised model."
+        "Planned and implemented marketing related GDPR solutions, focused around data collection affiliates marketing and 3rd party sharing of information.",
+        "Owned the 'pandemic response' in the tribe, which included aligning ~120 people across ~10 teams and being accountable for tribe-level metrics, reporting and 3rd party negotiations."
       ]
     },
     {
       "company": "Older work experience",
       "startDate": "2009",
       "endDate": "2016",
-      "summary": "Consolidation of older work experience. Working as a full-stack software engineer on CMS systems and intranets for an international audience. Teaching Python, C, general computer knowledge. Creating, evaluating and grading exams and assignments. Creating Linux custom environment for university use. Running a successful extracurricular programming club that grew from ~3 to ~35 members.",
+      "summary": "Consolidation of older work experience. Working as a full-stack software engineer on CMS systems and intranets for an international audience. Teaching Python, C, general computer knowledge. Creating, evaluating and grading university exams and assignments. Creating Linux custom environment for university use. Running a successful extracurricular programming club that grew from ~3 to ~35 members.",
       "highlights": [
         "Full-stack software engineer at Termitnjak d.o.o. (2013 - 2016)",
         "Lead of the programming club at Gimnazija Vič (2012 - 2016).",
@@ -104,16 +90,16 @@
       "website": "https://codefirstgirls.org.uk/",
       "startDate": "2019",
       "endDate": "2021",
-      "summary": "Volunteer instructor for multiple 10 week Code First Girl basic web development courses."
+      "summary": "Volunteer instructor for multiple 10 week Code First Girl basic web development courses, with over 80 participants."
     },
     {
       "organization": "Open Source",
       "summary": "Open source is an important part of any engineering toolset, and occasionally I had the opportunity to contribute back.",
       "highlights": [
-        "Attended various talks and conferences, and speaking at some.",
+        "Attended various talks and conferences as an attendee and speaker.",
         "Helped organise and attended two 'Zidanca sprints', one focused on developing Kotti and NixOS, the second being a strategic Plone 5 delivery sprint.",
-        "Worked on various OS projects, mainly in Plone, Pyramid and Kotti.",
-        "Part of core Plone contributors, allowed to write to Plone core code."
+        "Worked on various OS projects, mainly Plone, Pyramid, Kotti and Luigi.",
+        "Part of core Plone contributors team."
       ]
     }
   ],
@@ -126,37 +112,44 @@
       "endDate": "2012"
     }
   ],
-  "awards": [],
+  "awards": [
+    {
+      "title": "\"Top 5\" talk at QCon London 2025",
+      "date": "April 2025",
+      "awarder": "QCon London 2025",
+      "summary": "I've had the absolute pleasure of speaking at QCon London 2025, where my talk titled \"Creating Impactful Teams Across Diverse Work Environments\" was voted \"Top 5\" by attendees amongst ~100 sessions."
+    }
+  ],
   "publications": [],
   "skills": [
     {
-      "name": "Technical - expert",
-      "level": "Expert",
+      "name": "Technical expertise",
+      "level": "",
       "keywords": [
-        "Python, from data and web development to visualisations and GUI applications.",
-        "CI and CD pipelines (Git, Docker, Drone, blue-green deploy).",
-        "Scalable architecture approaches.",
-        "Various data pipelines (Airflow, Luigi, AWS Batch, Spark).",
-        "Technical and user metrics and effective testing."
-      ]
-    },
-    {
-      "name": "Technical - proficient",
-      "level": "Proficient",
-      "keywords": [
-        "Database systems (SQL and no-SQL; BigQuery, PostgreSQL, AWS Athena, AWS Glue, Databricks, Elasticsearch) at scale (terabytes of data).",
-        "AWS and infrastructure-as-code (CloudFormation, AWS EC2, AWS Batch, Lambda).",
-        "Modern front-end technologies (Angular, React, Web Components)."
+        "Languages: Expert in Python (data, back-end, visualisations), working knowledge of modern web development stack (React, Node.js, TypeScript)",
+        "Database systems: SQL and NoSQL (BigQuery, PostgreSQL, AWS Athena, AWS Glue, AWS DynamoDB, Databricks, ElasticSearch), scaling up to terabytes of data",
+        "Data pipelines: Large-scale pipelines (Airflow, Luigi, DBT, AWS Batch, Spark), scaling up to hundreds of thousands tasks per day.",
+        "Architecture & Operations: Scaleable systems design, cloud platforms (AWS, GCP), CI/CD (Git, Docker, Drone), infrastructure-as-code (CloudFormation, Terraform)",
+        "Testing & Reliability: Strong focus on experimentation, metrics, automation and dependable delivery processes."
       ]
     },
     {
       "name": "Leadership and management",
       "level": "",
       "keywords": [
-        "Experienced teacher, mentor, presenter and line manager.",
-        "Good teamwork and communication, especially when aligning with non-engineers.",
-        "Good knowledge of planning, impact estimation, time estimation and prioritisation techniques.",
-        "Experience with growing people, leading them through multiple promotions, role changes or squad changes."
+        "Experienced line manager, mentor and teacher for engineers at all levels.",
+        "Skilled in hiring, onboarding, and growing teams and individuals through multiple promotions, role or squad transitions, and performance improvement plans (PIPs).",
+        "Expertise with planning, impact estimation, prioritisation, alignment and stakeholder communication.",
+        "An advocate for psychological safety, cross-team collaboration, and clear communication."
+      ]
+    },
+    {
+      "name": "Emerging & cross-domain knowledge",
+      "level": "",
+      "keywords": [
+        "Theoretical and practical knowledge in applying AI/LLMs in professional and personal settings.",
+        "Comfortable bridging technical and non-technical discussions, especially around data-driven and data-informed decision-making and product strategy.",
+        "Experience and enthusiasm for turning chaos into order."
       ]
     }
   ],
