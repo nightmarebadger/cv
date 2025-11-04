@@ -4,7 +4,7 @@
     "label": "Engineering Manager, Technical Leader",
     "picture": "",
     "email": "natan.zabkar@gmail.com",
-    "summary": "Engineering Manager and Technical Leader with over 13 years of industry experience delivering complex systems across data, back-end and product domains. I enjoy tackling problems end-to-end from ideation and design to delivery, feedback and continuous improvement. Known for building effective, psychologically safe teams that deliver consistently under uncertain circumstances. Experienced in scaling organisations through hiring, mentoring and strong cross-functional alignment. Equally comfortable in technical deep-dives or strategic discussions on direction, impact, growth, and execution.",
+    "summary": "Engineering Manager and Technical Leader with over 13 years of industry experience delivering complex systems across data, back-end and product domains. I enjoy tackling problems end-to-end from ideation and design to delivery, feedback, and continuous improvement. Known for building effective, psychologically safe teams that deliver consistently under uncertain circumstances. Experienced in scaling organisations through hiring, mentoring and strong cross-functional alignment. Equally comfortable in technical deep-dives or strategic discussions on direction, impact, growth, and execution.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -34,12 +34,12 @@
       "summary": "Joining the Series A fintech startup as an Engineering Manager, I supported the company through various adaptations and strategic pivots, culminating in a successful acquisition. I led multiple cross-functional teams, and drove the definition and execution of the hiring process for many critical roles. I owned the technical and product direction for data systems and have worked directly with the founders on fundraising and due diligence.",
       "highlights": [
         "Orchestrated the re-defining of data flows and processes across the organisation to create detailed revenue, risk and portfolio health reports for fundraising purposes.",
-        "Led a major re-work to significantly improve reliability of reporting post post-acquisition to satisfy post-acquisition data requirements.",
+        "Led a major re-work to significantly improve reliability of reporting to satisfy post-acquisition data requirements.",
         "Designed core parts of the hiring process, conducted most of the interviews, and trained other interviewers. Roles ranged from \"working student\" roles to CTO and Head of Engineering positions.",
         "Guided teams to deliver various product features ranging across front-end, back-end, and data, using MVP and incremental delivery principles.",
         "Worked closely with the founders to represent the company during due diligence for fundraising and acquisition, owning the technical and process needs."
       ],
-      "techStack": "GCP, TypeScript, Go, Python, React, DBT, GitHub Actions."
+      "techStack": "GCP, TypeScript, Go, Python, React, DBT, GitHub Actions, OpenAI, Vertex AI."
     },
     {
       "company": "Wayflyer",
