@@ -1,10 +1,10 @@
 {
   "basics": {
-    "name": "Natan Žabkar",
-    "label": "Engineering Manager",
+    "name": "Natan Žabkar Nordberg",
+    "label": "Engineering Manager, Technical Leader",
     "picture": "",
     "email": "natan.zabkar@gmail.com",
-    "summary": "Engineering Manager and technical leader with over 13 years of industry experience delivering complex systems across data, back-end and product domains. I enjoy tackling problems end-to-end from ideation and design to delivery, feedback and continuous improvement. Known for building effective, psychologically safe teams that deliver consistently under uncertain circumstances. Experienced in scaling organisations through hiring, mentoring and strong cross-functional alignment. Equally comfortable in technical deep-dives or strategic discussions on direction, impact, growth, and execution.",
+    "summary": "Engineering Manager and Technical Leader with over 13 years of industry experience delivering complex systems across data, back-end and product domains. I enjoy tackling problems end-to-end from ideation and design to delivery, feedback and continuous improvement. Known for building effective, psychologically safe teams that deliver consistently under uncertain circumstances. Experienced in scaling organisations through hiring, mentoring and strong cross-functional alignment. Equally comfortable in technical deep-dives or strategic discussions on direction, impact, growth, and execution.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -15,7 +15,7 @@
     "profiles": [
       {
         "network": "LinkedIn",
-        "username": "Natan Žabkar",
+        "username": "Natan Žabkar Nordberg",
         "url": "https://www.linkedin.com/in/natanzabkar/"
       },
       {
@@ -48,7 +48,7 @@
       "summary": "I joined the company during a pivotal period when the engineering department was just dividing into two teams and still organising sprints directly with the COO. I've gotten heavily involved in people growth through hiring and onboarding and helped the company scale from 14 to 90+ engineers. I've had the pleasure of building two teams around me as the Lead Engineer and Engineering Manager, working to make us an effective and psychologically safe group while running cross-team projects.",
       "highlights": [
         "Barely a month into the job, I led a multi-week response to a Google verification incident that required significant changes to our onboarding flows, authentication, secrets management, privacy policy and Google console setup, without adversely affecting our customers.",
-        "Planned, technically designed and successfully delivered 'multi-store', the first big cross-team project after a restructure into smaller pods. This involved changes to the majority of our data systems plus a live migration of all ~3000 customers, all achieved without disrupting operation.",
+        "Planned, technically designed and delivered 'multi-store', the first big cross-team project after a restructure into smaller pods. This involved changes to the majority of our data systems plus a live migration of all ~3000 customers, all achieved without disrupting operation.",
         "Started with hands-on coding to help delivery, moved to a hands-off enablement role as the team grew.",
         "Conducted 5-10 interviews weekly for a few months, trained other interviewers."
       ]
@@ -59,7 +59,7 @@
       "website": "https://www.skyscanner.net/",
       "startDate": "January 2016",
       "endDate": "October 2021",
-      "summary": "Started as a software engineer in a marketing-focused engineering team, progressing to technical lead in two years and then moving into management. I ended up leading two squads and line managing up to 13 people, picking up both the technical and product lead role in one squad. My technical focus shifted to higher level planning and alignment, with a focus on architecture and systems design, though I continued to regularly work on low-level implementation.",
+      "summary": "Started as a software engineer in a marketing-focused engineering team, progressing to technical lead in two years and then moving into management. I ended up leading two squads and line managing 13 people, picking up both the technical and product lead role in one squad. My focus shifted to higher level planning and alignment, especially on architecture and systems design, though I continued to regularly work on low-level implementation.",
       "highlights": [
         "Responsible for delivery, quality and dependability of the squad. This included multiple years of quarterly planning, impact and delivery estimations, and stakeholder management.",
         "Accountable for the marketing tracking, valuation, and attribution pipeline for the full company.",
@@ -73,9 +73,9 @@
       "company": "Older work experience",
       "startDate": "2009",
       "endDate": "2016",
-      "summary": "Consolidation of older work experience. Working as a full-stack software engineer on CMS systems and intranets for an international audience. Teaching Python, C, general computer knowledge. Creating, evaluating and grading university exams and assignments. Creating Linux custom environment for university use. Running a successful extracurricular programming club that grew from ~3 to ~35 members.",
+      "summary": "Consolidation of older work experience. Working as a full-stack Software Engineer on CMS systems and intranets for an international audience. Teaching Python, C, general computer knowledge. Creating, evaluating and grading university exams and assignments. Creating Linux custom environment for university use. Running an extracurricular programming club that grew from ~3 to ~35 members.",
       "highlights": [
-        "Full-stack software engineer at Termitnjak d.o.o. (2013 - 2016)",
+        "Full-stack Software Engineer at Termitnjak d.o.o. (2013 - 2016)",
         "Lead of the programming club at Gimnazija Vič (2012 - 2016).",
         "Demonstrator / teaching assistant at University of Ljubljana, FMF (2010 - 2013).",
         "Technical work in computer center at University of Ljubljana, FMF (2011 - 2012).",
@@ -87,10 +87,10 @@
     {
       "organization": "Code First Girls",
       "position": "Instructor",
-      "website": "https://codefirstgirls.org.uk/",
+      "website": "https://codefirstgirls.com/",
       "startDate": "2019",
       "endDate": "2021",
-      "summary": "Volunteer instructor for multiple 10 week Code First Girl basic web development courses, with over 80 participants."
+      "summary": "Volunteer instructor for multiple 10 week Code First Girl basic web development courses with over 80 participants."
     },
     {
       "organization": "Open Source",
@@ -137,7 +137,7 @@
       "name": "Leadership and management",
       "level": "",
       "keywords": [
-        "Experienced line manager, mentor and teacher for engineers at all levels.",
+        "Experienced leader, line manager, mentor and teacher for people at all levels.",
         "Skilled in hiring, onboarding, and growing teams and individuals through multiple promotions, role or squad transitions, and performance improvement plans (PIPs).",
         "Expertise with planning, impact estimation, prioritisation, alignment and stakeholder communication.",
         "An advocate for psychological safety, cross-team collaboration, and clear communication."
